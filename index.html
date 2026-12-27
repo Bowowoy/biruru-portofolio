@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
 
@@ -28,7 +28,7 @@
       <nav class="nav-group" aria-label="Primary Navigation">
         <button class="nav-link active" id="navWorkBtn" data-view="work">Work</button>
         <button class="nav-link" id="navAboutBtn" data-view="about">About / Contact</button>
-        <button class="btn-customize" id="openStudioBtn" aria-label="Open Studio Customizer">
+        <button class="btn-customize" id="openStudioBtn" aria-label="Open Studio Customizer" hidden disabled style="display:none;">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 20h9"></path>
             <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
@@ -204,8 +204,8 @@
   </div>
 
   <!-- ========================= STUDIO CUSTOMIZER DRAWER ========================= -->
-  <div class="studio-backdrop" id="studioBackdrop"></div>
-  <aside class="studio-drawer" id="studioDrawer" aria-label="Studio Customizer">
+  <div class="studio-backdrop" id="studioBackdrop" hidden style="display:none;"></div>
+  <aside class="studio-drawer" id="studioDrawer" aria-label="Studio Customizer" hidden style="display:none;">
     <div class="studio-header">
       <div>
         <div class="studio-title">Studio Customizer</div>
@@ -428,7 +428,7 @@
   <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="config.js"></script>
-  <script src="app.js"></script>
+  <script src="config.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

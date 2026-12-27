@@ -196,16 +196,19 @@
     document.getElementById("contactLocationDisplay").textContent = s.location;
     document.getElementById("contactStatusDisplay").textContent = s.availability;
 
-    const customizerEnabled = s.showCustomizer !== false;
+    const customizerEnabled = s.showCustomizer !== false && s.showCustomizer !== "false";
     const openStudioBtn = document.getElementById("openStudioBtn");
     if (openStudioBtn) {
       openStudioBtn.hidden = !customizerEnabled;
       openStudioBtn.disabled = !customizerEnabled;
       openStudioBtn.setAttribute("aria-hidden", String(!customizerEnabled));
+      openStudioBtn.style.display = customizerEnabled ? "" : "none";
     }
     if (studioDrawer && studioBackdrop) {
       studioDrawer.hidden = !customizerEnabled;
       studioBackdrop.hidden = !customizerEnabled;
+      studioDrawer.style.display = customizerEnabled ? "" : "none";
+      studioBackdrop.style.display = customizerEnabled ? "" : "none";
       if (!customizerEnabled) {
         studioDrawer.classList.remove("open");
         studioBackdrop.classList.remove("open");
