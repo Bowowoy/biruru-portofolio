@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR STUDIO — Packaging, Streetwear &amp; Social Media Design Portfolio</title>
+  <meta name="description" content="Portofolio graphic design yang berfokus pada Packaging Design, Streetwear Design, dan Social Media Design. Sepenuhnya dapat dikustomisasi secara live." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E0472E'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts for instant live typography switching -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================= HEADER ========================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#work" class="brand-mark" id="brandLink" data-view="work">
+        <span id="brandNameText">YOUR STUDIO</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-role" id="brandRoleText">Packaging • Streetwear • Social Media</span>
+      </a>
+
+      <nav class="nav-group" aria-label="Primary Navigation">
+        <button class="nav-link active" id="navWorkBtn" data-view="work">Work</button>
+        <button class="nav-link" id="navAboutBtn" data-view="about">About / Contact</button>
+        <button class="btn-customize" id="openStudioBtn" aria-label="Open Studio Customizer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Customize</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================= WORK VIEW ========================= -->
+  <main id="workView" class="view-section active">
+    <section class="hero-intro">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="availabilityText">Available for Freelance &amp; Collaborations</span>
+        </div>
+        <h1 class="hero-title" id="heroGreeting">Hello! Welcome to my portfolio</h1>
+        <p class="hero-tagline" id="heroTagline"></p>
+      </div>
+      <div class="hero-actions">
+        <a href="mailto:hello@yourstudio.design" class="hero-email-btn" id="heroEmailBtn">
+          <span id="heroCtaLabel">Start a Project</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <div class="hero-socials" id="heroSocials"></div>
+      </div>
+    </section>
+
+    <section class="filter-bar" aria-label="Portfolio Categories">
+      <div class="filter-tabs" id="filterTabs"></div>
+      <div class="filter-count" id="filterCount"></div>
+    </section>
+
+    <section class="gallery-section" aria-label="Portfolio Projects">
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </section>
+  </main>
+
+  <!-- ========================= ABOUT / CONTACT VIEW ========================= -->
+  <section id="aboutView" class="view-section">
+    <div class="about-container">
+      <div class="about-grid">
+        <div>
+          <h2 class="about-headline" id="aboutHeadline"></h2>
+          <div class="about-bio" id="aboutBio"></div>
+
+          <div class="services-list" id="servicesList"></div>
+
+          <div class="clients-strip">
+            <div class="clients-label">Selected Clients &amp; Collaborators</div>
+            <div class="clients-list" id="clientsList"></div>
+          </div>
+        </div>
+
+        <aside class="contact-card" aria-label="Contact Information">
+          <h3>Let’s work together</h3>
+          <p class="sub">Kirim brief singkat atau sapa langsung untuk diskusi proyek baru.</p>
+
+          <div class="contact-meta-row">
+            <span>Email</span>
+            <div>
+              <strong id="contactEmailDisplay">hello@yourstudio.design</strong>
+              <button class="copy-email-btn" id="copyEmailBtn" type="button">Copy</button>
+            </div>
+          </div>
+          <div class="contact-meta-row">
+            <span>Location</span>
+            <strong id="contactLocationDisplay">Jakarta, Indonesia</strong>
+          </div>
+          <div class="contact-meta-row">
+            <span>Status</span>
+            <strong id="contactStatusDisplay">Available</strong>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="field-group">
+              <label for="cfName">Nama</label>
+              <input class="field-input" id="cfName" type="text" placeholder="Nama kamu atau brand" required />
+            </div>
+            <div class="field-group">
+              <label for="cfEmail">Email</label>
+              <input class="field-input" id="cfEmail" type="email" placeholder="kamu@brand.com" required />
+            </div>
+            <div class="field-group">
+              <label for="cfService">Kebutuhan Proyek</label>
+              <select class="field-select" id="cfService">
+                <option value="Packaging Design">Packaging Design</option>
+                <option value="Streetwear Design">Streetwear Design</option>
+                <option value="Social Media Design">Social Media Design</option>
+                <option value="Full Visual Identity">Full Visual Identity</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="cfMessage">Ceritakan Proyekmu</label>
+              <textarea class="field-textarea" id="cfMessage" placeholder="Timeline, jumlah SKU/konten, atau referensi visual..." required></textarea>
+            </div>
+            <button class="btn-primary" type="submit">Kirim Pesan ↗</button>
+          </form>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <button class="back-to-top" id="backToTopBtn" type="button">↑ Back to Top</button>
+      <p class="footer-copy" id="footerCopy"></p>
+    </div>
+  </footer>
+
+  <!-- ========================= CASE STUDY MODAL ========================= -->
+  <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+    <div class="case-topbar">
+      <button class="case-back-btn" id="caseCloseBtn" type="button">← Back to Work</button>
+      <div class="case-nav-arrows">
+        <button class="btn-secondary" id="casePrevBtn" type="button">← Prev</button>
+        <button class="btn-secondary" id="caseNextBtn" type="button">Next →</button>
+      </div>
+    </div>
+
+    <div class="case-body">
+      <div class="case-header">
+        <div>
+          <div class="case-cat" id="caseCategory"></div>
+          <h2 class="case-title" id="caseTitle"></h2>
+          <p class="case-story" id="caseStory"></p>
+        </div>
+
+        <div class="case-meta-grid">
+          <div>
+            <div class="meta-item-label">Client</div>
+            <div class="meta-item-value" id="caseClient"></div>
+          </div>
+          <div>
+            <div class="meta-item-label">Year</div>
+            <div class="meta-item-value" id="caseYear"></div>
+          </div>
+          <div>
+            <div class="meta-item-label">Deliverables</div>
+            <div class="deliverables-tags" id="caseDeliverables"></div>
+          </div>
+          <div>
+            <div class="meta-item-label">Color Palette</div>
+            <div class="palette-swatches" id="casePalette"></div>
+          </div>
+          <div id="caseExternalWrap" style="display:none;">
+            <a href="#" target="_blank" rel="noopener" class="btn-primary" id="caseExternalLink" style="width:100%;">View Live Project ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="case-gallery" id="caseGallery"></div>
+
+      <div class="case-footer-nav">
+        <button class="btn-secondary" id="casePrevFooter" type="button" style="text-align:left; display:block; padding:12px 18px;">
+          <div class="case-nav-label">Previous Project</div>
+          <div class="case-nav-title" id="casePrevTitle"></div>
+        </button>
+        <button class="btn-secondary case-next-link" id="caseNextFooter" type="button" style="display:block; padding:12px 18px;">
+          <div class="case-nav-label">Next Project</div>
+          <div class="case-nav-title" id="caseNextTitle"></div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= LIGHTBOX ========================= -->
+  <div class="lightbox" id="lightbox" aria-label="Zoomed Image View">
+    <img id="lightboxImg" src="" alt="Zoomed artwork preview" />
+  </div>
+
+  <!-- ========================= STUDIO CUSTOMIZER DRAWER ========================= -->
+  <div class="studio-backdrop" id="studioBackdrop"></div>
+  <aside class="studio-drawer" id="studioDrawer" aria-label="Studio Customizer">
+    <div class="studio-header">
+      <div>
+        <div class="studio-title">Studio Customizer</div>
+        <div class="studio-subtitle">Edit seluruh tampilan, teks, dan karya secara live</div>
+      </div>
+      <button class="studio-close" id="closeStudioBtn" type="button" aria-label="Close Customizer">×</button>
+    </div>
+
+    <div class="studio-tabs" role="tablist">
+      <button class="studio-tab active" data-tab="brand" role="tab">Brand</button>
+      <button class="studio-tab" data-tab="style" role="tab">Style</button>
+      <button class="studio-tab" data-tab="projects" role="tab">Projects</button>
+      <button class="studio-tab" data-tab="data" role="tab">Backup</button>
+    </div>
+
+    <div class="studio-body">
+      <!-- TAB 1: BRAND & COPY -->
+      <div class="studio-panel active" id="panel-brand">
+        <div class="studio-section-label">Identitas Studio</div>
+        <div class="field-group">
+          <label for="stBrandName">Nama Brand / Desainer</label>
+          <input class="field-input" id="stBrandName" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stRole">Subjudul Spesialisasi</label>
+          <input class="field-input" id="stRole" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stGreeting">Headline Sapaan (Hero)</label>
+          <input class="field-input" id="stGreeting" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stTagline">Deskripsi Singkat</label>
+          <textarea class="field-textarea" id="stTagline"></textarea>
+        </div>
+
+        <div class="studio-section-label">Kontak &amp; Status</div>
+        <div class="field-group">
+          <label for="stEmail">Email</label>
+          <input class="field-input" id="stEmail" type="email" />
+        </div>
+        <div class="field-group">
+          <label for="stLocation">Lokasi</label>
+          <input class="field-input" id="stLocation" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stAvailability">Status Ketersediaan</label>
+          <input class="field-input" id="stAvailability" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stCtaLabel">Teks Tombol CTA</label>
+          <input class="field-input" id="stCtaLabel" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stCopyright">Copyright Footer</label>
+          <input class="field-input" id="stCopyright" type="text" />
+        </div>
+
+        <div class="studio-section-label">Social Links</div>
+        <div id="stSocialsEditor" style="display:flex; flex-direction:column; gap:8px;"></div>
+
+        <div class="studio-section-label">Halaman About</div>
+        <div class="field-group">
+          <label for="stAboutHeadline">Headline About</label>
+          <input class="field-input" id="stAboutHeadline" type="text" />
+        </div>
+        <div class="field-group">
+          <label for="stAboutBio">Paragraf Bio (pisahkan dengan baris kosong)</label>
+          <textarea class="field-textarea" id="stAboutBio" style="min-height:110px;"></textarea>
+        </div>
+        <div class="field-group">
+          <label for="stClients">Daftar Klien (pisahkan dengan koma)</label>
+          <input class="field-input" id="stClients" type="text" />
+        </div>
+      </div>
+
+      <!-- TAB 2: VISUAL STYLE -->
+      <div class="studio-panel" id="panel-style">
+        <div class="studio-section-label">Preset Tema</div>
+        <div class="preset-grid" id="presetGrid">
+          <button class="preset-card" data-preset="gallery-white" type="button">
+            <span class="preset-swatch" style="background:linear-gradient(135deg,#FFFFFF 50%,#111111 50%);"></span>
+            Gallery White
+          </button>
+          <button class="preset-card" data-preset="warm-archive" type="button">
+            <span class="preset-swatch" style="background:linear-gradient(135deg,#F6F1E7 50%,#1D1B18 50%);"></span>
+            Warm Archive
+          </button>
+          <button class="preset-card" data-preset="obsidian-dark" type="button">
+            <span class="preset-swatch" style="background:linear-gradient(135deg,#111214 50%,#F5F5F2 50%);"></span>
+            Obsidian Dark
+          </button>
+          <button class="preset-card" data-preset="electric-studio" type="button">
+            <span class="preset-swatch" style="background:linear-gradient(135deg,#F4F4F1 50%,#1847B7 50%);"></span>
+            Electric Blue
+          </button>
+        </div>
+
+        <div class="studio-section-label">Warna Kustom</div>
+        <div class="color-row">
+          <label class="color-field">
+            <input type="color" id="stBgColor" />
+            <span>Background</span>
+          </label>
+          <label class="color-field">
+            <input type="color" id="stTextColor" />
+            <span>Teks Utama</span>
+          </label>
+          <label class="color-field">
+            <input type="color" id="stAccentColor" />
+            <span>Warna Aksen</span>
+          </label>
+          <label class="color-field">
+            <input type="color" id="stSurfaceColor" />
+            <span>Surface</span>
+          </label>
+        </div>
+
+        <div class="studio-section-label">Tipografi (Google Fonts)</div>
+        <div class="field-group">
+          <label for="stFontHeading">Font Judul / Heading</label>
+          <select class="field-select" id="stFontHeading">
+            <option value="Space Grotesk">Space Grotesk (Modern Geometric)</option>
+            <option value="Syne">Syne (Bold Art &amp; Streetwear)</option>
+            <option value="Plus Jakarta Sans">Plus Jakarta Sans (Clean Crisp)</option>
+            <option value="DM Sans">DM Sans (Swiss Minimal)</option>
+            <option value="Playfair Display">Playfair Display (Editorial Serif)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="stFontBody">Font Isi / Body</label>
+          <select class="field-select" id="stFontBody">
+            <option value="Plus Jakarta Sans">Plus Jakarta Sans</option>
+            <option value="DM Sans">DM Sans</option>
+            <option value="Space Grotesk">Space Grotesk</option>
+          </select>
+        </div>
+
+        <div class="studio-section-label">Grid Galeri</div>
+        <div class="field-group">
+          <label for="stGridCols">Jumlah Kolom Desktop</label>
+          <select class="field-select" id="stGridCols">
+            <option value="2">2 Kolom (Large Showcase)</option>
+            <option value="3">3 Kolom (Smirap Classic)</option>
+            <option value="4">4 Kolom (Dense Archive)</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <div class="range-row">
+            <span>Jarak Antar Kartu (Gap)</span>
+            <span id="stGridGapVal">18px</span>
+          </div>
+          <input class="studio-range" id="stGridGap" type="range" min="0" max="40" step="2" />
+        </div>
+
+        <div class="field-group">
+          <div class="range-row">
+            <span>Sudut Kartu (Radius)</span>
+            <span id="stCardRadiusVal">4px</span>
+          </div>
+          <input class="studio-range" id="stCardRadius" type="range" min="0" max="24" step="2" />
+        </div>
+
+        <div class="field-group">
+          <label for="stCardAspect">Rasio Gambar Kartu</label>
+          <select class="field-select" id="stCardAspect">
+            <option value="4 / 3">4 : 3 (Landscape Classic)</option>
+            <option value="1 / 1">1 : 1 (Square Feed)</option>
+            <option value="3 / 4">3 : 4 (Portrait Poster)</option>
+            <option value="16 / 10">16 : 10 (Wide Editorial)</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="stShowCaptions">Tampilan Judul di Grid</label>
+          <select class="field-select" id="stShowCaptions">
+            <option value="hover">Muncul saat Hover (Mirip Smirap)</option>
+            <option value="always">Selalu Tampil di Bawah Kartu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- TAB 3: PROJECTS MANAGER -->
+      <div class="studio-panel" id="panel-projects">
+        <button class="btn-primary" id="addNewProjectBtn" type="button" style="width:100%;">+ Tambah Proyek Baru</button>
+
+        <div id="projectEditorContainer" style="display:none;"></div>
+
+        <div class="studio-section-label">Daftar Karya (<span id="pmCount">0</span>)</div>
+        <div class="pm-list" id="pmList"></div>
+      </div>
+
+      <!-- TAB 4: BACKUP & EXPORT -->
+      <div class="studio-panel" id="panel-data">
+        <div class="studio-section-label">Simpan &amp; Pindahkan Konfigurasi</div>
+        <p style="font-size:0.84rem; color:#555; line-height:1.6;">
+          Semua perubahan kamu tersimpan otomatis di browser ini. Untuk menyimpan permanen atau upload ke hosting, export sebagai file <code>config.js</code> atau <code>JSON</code>.
+        </p>
+
+        <button class="btn-primary" id="exportJsonBtn" type="button">↓ Download Backup (.json)</button>
+        <button class="btn-secondary" id="copyConfigJsBtn" type="button">Copy Kode config.js</button>
+
+        <label class="btn-secondary" style="cursor:pointer;">
+          ↑ Import File Backup (.json)
+          <input type="file" id="importJsonInput" accept="application/json" style="display:none;" />
+        </label>
+
+        <div class="studio-section-label" style="margin-top:10px;">Reset</div>
+        <button class="btn-secondary btn-danger" id="resetConfigBtn" type="button">Reset ke Desain Default</button>
+      </div>
+    </div>
+
+    <div class="studio-footer">
+      <span class="saved-badge">● Auto-saved locally</span>
+      <span id="studioVersionNote">Ready to deploy</span>
+    </div>
+  </aside>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

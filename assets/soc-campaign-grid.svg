@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="shadow" x="-8%" y="-8%" width="118%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#111111" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="c1"><rect x="76" y="132" width="320" height="400" rx="14"/></clipPath>
+    <clipPath id="c2"><rect x="440" y="102" width="320" height="400" rx="14"/></clipPath>
+    <clipPath id="c3"><rect x="804" y="132" width="320" height="400" rx="14"/></clipPath>
+  </defs>
+
+  <!-- Background studio paper -->
+  <rect width="1200" height="900" fill="#ECEAE3"/>
+  <rect x="0" y="640" width="1200" height="260" fill="#E3E0D7"/>
+
+  <!-- Subtle top label bar -->
+  <text x="76" y="68" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#222222">INSTAGRAM CAROUSEL SYSTEM</text>
+  <text x="1124" y="68" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" text-anchor="end" fill="#666666">1080 × 1350 PX • 01—03</text>
+
+  <!-- CARD 1: Cobalt Blue Cover Slide -->
+  <g filter="url(#shadow)">
+    <rect x="76" y="132" width="320" height="400" rx="14" fill="#1847B7"/>
+    <g clip-path="url(#c1)">
+      <circle cx="330" cy="180" r="110" fill="#F2B705"/>
+      <path d="M76 410 A160 160 0 0 1 236 250 L236 532 L76 532 Z" fill="#E0472E"/>
+      <rect x="236" y="420" width="160" height="112" fill="#F7F4EB"/>
+      <circle cx="316" cy="476" r="28" fill="#111111"/>
+      <circle cx="316" cy="476" r="12" fill="#F2B705"/>
+      <text x="102" y="182" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#F7F4EB">SOLA ROASTERY</text>
+      <text x="102" y="256" font-family="Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-1.5" fill="#FFFFFF">BOLD</text>
+      <text x="102" y="302" font-family="Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-1.5" fill="#FFFFFF">BREWS</text>
+      <text x="102" y="348" font-family="Helvetica Neue, Arial, sans-serif" font-size="46" font-weight="900" letter-spacing="-1.5" fill="#F2B705">2026.</text>
+      <text x="102" y="502" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">SWIPE →</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: Warm Cream Editorial Slide (elevated center) -->
+  <g filter="url(#shadow)">
+    <rect x="440" y="102" width="320" height="400" rx="14" fill="#FAF6EE"/>
+    <g clip-path="url(#c2)">
+      <rect x="440" y="102" width="320" height="60" fill="#111111"/>
+      <text x="466" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2" fill="#FAF6EE">02 / TASTING NOTES</text>
+      <text x="734" y="138" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end" fill="#F2B705">NEW DROP</text>
+
+      <!-- Geometric grid blocks -->
+      <rect x="466" y="186" width="128" height="128" fill="#E0472E"/>
+      <circle cx="530" cy="250" r="38" fill="#FAF6EE"/>
+      <path d="M530 212 A38 38 0 0 1 568 250 L530 250 Z" fill="#1847B7"/>
+
+      <rect x="606" y="186" width="128" height="60" fill="#F2B705"/>
+      <rect x="606" y="254" width="60" height="60" fill="#1847B7"/>
+      <rect x="674" y="254" width="60" height="60" fill="#1B6B50"/>
+
+      <text x="466" y="362" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8" fill="#111111">Bright citrus,</text>
+      <text x="466" y="394" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8" fill="#111111">wild honey &amp;</text>
+      <text x="466" y="426" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8" fill="#E0472E">cocoa finish.</text>
+
+      <line x1="466" y1="454" x2="734" y2="454" stroke="#111111" stroke-width="2"/>
+      <text x="466" y="478" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#444444">ETHIOPIA • YIRGACHEFFE</text>
+      <text x="734" y="478" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="end" fill="#111111">250G</text>
+    </g>
+  </g>
+
+  <!-- CARD 3: Vermilion Red Promo Slide -->
+  <g filter="url(#shadow)">
+    <rect x="804" y="132" width="320" height="400" rx="14" fill="#E0472E"/>
+    <g clip-path="url(#c3)">
+      <path d="M804 132 L1124 132 L1124 270 L964 190 L804 270 Z" fill="#111111"/>
+      <circle cx="964" cy="316" r="78" fill="#F2B705"/>
+      <text x="964" y="308" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="800" text-anchor="middle" fill="#111111">SAVE</text>
+      <text x="964" y="352" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="#111111">20%</text>
+
+      <text x="964" y="190" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1" text-anchor="middle" fill="#FAF6EE">LAUNCH WEEK</text>
+
+      <rect x="844" y="424" width="240" height="54" rx="27" fill="#FAF6EE"/>
+      <text x="964" y="457" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.5" text-anchor="middle" fill="#111111">ORDER NOW →</text>
+      <text x="964" y="506" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" text-anchor="middle" fill="#FAF6EE">@SOLAROASTERY</text>
+    </g>
+  </g>
+
+  <!-- Bottom Campaign Strip Cards -->
+  <g filter="url(#shadow)">
+    <rect x="76" y="592" width="1048" height="232" rx="14" fill="#111111"/>
+    <text x="116" y="646" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#F2B705">SOCIAL CAMPAIGN KIT</text>
+    <text x="116" y="704" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="-1.5" fill="#FFFFFF">Color-Block Feed</text>
+    <text x="116" y="756" font-family="Helvetica Neue, Arial, sans-serif" font-size="48" font-weight="900" letter-spacing="-1.5" fill="#FFFFFF">&amp; Carousel System</text>
+    <text x="116" y="794" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="500" fill="#B5B5B5">24 editable templates • Reels covers • Story polls • Launch countdowns</text>
+
+    <!-- Swatches right -->
+    <rect x="786" y="642" width="64" height="132" rx="8" fill="#1847B7"/>
+    <rect x="862" y="642" width="64" height="132" rx="8" fill="#E0472E"/>
+    <rect x="938" y="642" width="64" height="132" rx="8" fill="#F2B705"/>
+    <rect x="1014" y="642" width="64" height="132" rx="8" fill="#FAF6EE"/>
+  </g>
+</svg>

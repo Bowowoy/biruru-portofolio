@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="s" x="-10%" y="-10%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="p1"><rect x="104" y="136" width="290" height="516" rx="22"/></clipPath>
+    <clipPath id="p2"><rect x="455" y="106" width="290" height="516" rx="22"/></clipPath>
+    <clipPath id="p3"><rect x="806" y="136" width="290" height="516" rx="22"/></clipPath>
+  </defs>
+
+  <!-- Crisp studio backdrop -->
+  <rect width="1200" height="900" fill="#F4F4F2"/>
+  <rect x="0" y="690" width="1200" height="210" fill="#EAEAE6"/>
+
+  <!-- Top meta line -->
+  <text x="104" y="68" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#111111">9:16 DROP STORIES &amp; REELS</text>
+  <text x="1096" y="68" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" text-anchor="end" fill="#666666">STREETWEAR LAUNCH CAMPAIGN</text>
+
+  <!-- STORY 1: Acid Lime + Black -->
+  <g filter="url(#s)">
+    <rect x="104" y="136" width="290" height="516" rx="22" fill="#111111"/>
+    <g clip-path="url(#p1)">
+      <rect x="104" y="136" width="290" height="8" fill="#C9F23D"/>
+      <rect x="128" y="164" width="110" height="3" rx="1.5" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="244" y="164" width="126" height="3" rx="1.5" fill="#FFFFFF" opacity="0.3"/>
+
+      <circle cx="249" cy="368" r="108" fill="#C9F23D"/>
+      <path d="M104 420 L394 316 L394 342 L104 446 Z" fill="#111111"/>
+      <text x="249" y="242" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#C9F23D">SYSTEM // 04</text>
+      <text x="249" y="382" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2" text-anchor="middle" fill="#111111">DROP</text>
+      <text x="249" y="438" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2" text-anchor="middle" fill="#FFFFFF">NOW</text>
+
+      <rect x="134" y="544" width="230" height="46" rx="23" fill="#C9F23D"/>
+      <text x="249" y="572" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="900" letter-spacing="1.6" text-anchor="middle" fill="#111111">TAP TO SHOP CAPSULE</text>
+      <text x="249" y="622" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" text-anchor="middle" fill="#888888">LIMITED 150 PCS WORLDWIDE</text>
+    </g>
+  </g>
+
+  <!-- STORY 2: Burnt Orange Centerpiece -->
+  <g filter="url(#s)">
+    <rect x="455" y="106" width="290" height="516" rx="22" fill="#E65224"/>
+    <g clip-path="url(#p2)">
+      <rect x="479" y="134" width="76" height="3" rx="1.5" fill="#111111"/>
+      <rect x="562" y="134" width="76" height="3" rx="1.5" fill="#111111"/>
+      <rect x="645" y="134" width="76" height="3" rx="1.5" fill="#111111" opacity="0.35"/>
+
+      <rect x="455" y="176" width="290" height="206" fill="#F8F5EE"/>
+      <!-- Bold graphic tee abstract emblem -->
+      <rect x="505" y="206" width="190" height="146" fill="#111111"/>
+      <circle cx="600" cy="279" r="46" fill="#E65224"/>
+      <rect x="580" y="259" width="40" height="40" fill="#F8F5EE" transform="rotate(45 600 279)"/>
+
+      <text x="483" y="432" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2.4" fill="#111111">HEAVYWEIGHT 420 GSM</text>
+      <text x="483" y="478" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.2" fill="#FFFFFF">BOX FIT</text>
+      <text x="483" y="518" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1.2" fill="#111111">HOODIE</text>
+
+      <line x1="483" y1="544" x2="717" y2="544" stroke="#111111" stroke-width="2"/>
+      <text x="483" y="576" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF">IDR 689K</text>
+      <text x="717" y="576" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="end" fill="#111111">FRI • 19:00 WIB</text>
+    </g>
+  </g>
+
+  <!-- STORY 3: Emerald Green Countdown -->
+  <g filter="url(#s)">
+    <rect x="806" y="136" width="290" height="516" rx="22" fill="#124E3B"/>
+    <g clip-path="url(#p3)">
+      <rect x="830" y="164" width="242" height="3" rx="1.5" fill="#F8F5EE" opacity="0.7"/>
+      <text x="951" y="216" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#C9F23D">COUNTDOWN</text>
+
+      <!-- Big Timer Box -->
+      <rect x="834" y="246" width="234" height="170" rx="16" fill="#F8F5EE"/>
+      <text x="951" y="346" font-family="Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-2" text-anchor="middle" fill="#111111">02:14</text>
+      <text x="951" y="384" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2" text-anchor="middle" fill="#124E3B">HOURS UNTIL LIVE</text>
+
+      <!-- Diagonal hazard bar -->
+      <rect x="806" y="454" width="290" height="44" fill="#C9F23D"/>
+      <text x="951" y="482" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="2" text-anchor="middle" fill="#111111">NO RESTOCK • ARCHIVE ONLY</text>
+
+      <rect x="846" y="544" width="210" height="44" rx="22" fill="none" stroke="#F8F5EE" stroke-width="2"/>
+      <text x="951" y="571" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.6" text-anchor="middle" fill="#F8F5EE">SET REMINDER</text>
+    </g>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="600" y="772" font-family="Helvetica Neue, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.6" text-anchor="middle" fill="#111111">High-Conversion Story &amp; Drop Posters</text>
+  <text x="600" y="808" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2" text-anchor="middle" fill="#666666">MOTION-READY VERTICAL TEMPLATES • FIGMA &amp; PSD</text>
+</svg>

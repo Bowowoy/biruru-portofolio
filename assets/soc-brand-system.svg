@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#111111" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#161616"/>
+
+  <!-- Left editorial title block -->
+  <text x="72" y="110" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5" fill="#F2B705">VISUAL CONTENT SYSTEM</text>
+  <text x="72" y="182" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2" fill="#FFFFFF">Koma</text>
+  <text x="72" y="242" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2" fill="#FFFFFF">Matcha</text>
+  <text x="72" y="302" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-2" fill="#7CD992">Feed Grid.</text>
+
+  <text x="72" y="370" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#BDBDBD">3×3 cohesive Instagram grid</text>
+  <text x="72" y="396" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#BDBDBD">direction blending bold pop-art</text>
+  <text x="72" y="422" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#BDBDBD">vector art &amp; product clarity.</text>
+
+  <!-- Brand Pills -->
+  <rect x="72" y="476" width="136" height="36" rx="18" fill="#262626"/>
+  <text x="140" y="499" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#FFFFFF">INSTAGRAM</text>
+
+  <rect x="220" y="476" width="112" height="36" rx="18" fill="#262626"/>
+  <text x="276" y="499" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#FFFFFF">TIKTOK</text>
+
+  <!-- Color System -->
+  <text x="72" y="592" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.4" fill="#888888">PALETTE</text>
+  <circle cx="96" cy="634" r="24" fill="#2E7D4F"/>
+  <circle cx="156" cy="634" r="24" fill="#7CD992"/>
+  <circle cx="216" cy="634" r="24" fill="#F6F1E4"/>
+  <circle cx="276" cy="634" r="24" fill="#E8623C"/>
+
+  <text x="72" y="796" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#FFFFFF">KOMA STUDIO</text>
+  <text x="72" y="820" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" fill="#777777">Art Direction &amp; Social Design • 2026</text>
+
+  <!-- 3x3 Instagram Grid Mockup on Right -->
+  <g filter="url(#sh)" transform="translate(468, 92)">
+    <!-- Outer frame -->
+    <rect x="-24" y="-24" width="708" height="764" rx="20" fill="#FFFFFF"/>
+
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="212" height="212" rx="8" fill="#2E7D4F"/>
+    <circle cx="106" cy="106" r="64" fill="#7CD992"/>
+    <circle cx="106" cy="106" r="28" fill="#F6F1E4"/>
+    <text x="106" y="192" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="2" text-anchor="middle" fill="#FFFFFF">UJI CEREMONIAL</text>
+
+    <rect x="224" y="0" width="212" height="212" rx="8" fill="#F6F1E4"/>
+    <text x="246" y="76" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="-1" fill="#111111">WHISK</text>
+    <text x="246" y="114" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="-1" fill="#2E7D4F">SLOW,</text>
+    <text x="246" y="152" font-family="Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="-1" fill="#E8623C">SIP BOLD.</text>
+
+    <rect x="448" y="0" width="212" height="212" rx="8" fill="#E8623C"/>
+    <path d="M448 212 L554 56 L660 212 Z" fill="#F6F1E4"/>
+    <circle cx="554" cy="158" r="24" fill="#2E7D4F"/>
+
+    <!-- Row 2 -->
+    <rect x="0" y="224" width="212" height="212" rx="8" fill="#111111"/>
+    <text x="106" y="316" font-family="Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="900" text-anchor="middle" fill="#7CD992">01</text>
+    <text x="106" y="352" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#FFFFFF">FIRST HARVEST</text>
+    <text x="106" y="376" font-family="Helvetica Neue, Arial, sans-serif" font-size="12" letter-spacing="1.5" text-anchor="middle" fill="#999999">KYOTO, JAPAN</text>
+
+    <rect x="224" y="224" width="212" height="212" rx="8" fill="#7CD992"/>
+    <rect x="268" y="268" width="124" height="124" rx="62" fill="#2E7D4F"/>
+    <text x="330" y="336" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="1" text-anchor="middle" fill="#F6F1E4">KOMA</text>
+
+    <rect x="448" y="224" width="212" height="212" rx="8" fill="#F6F1E4"/>
+    <rect x="476" y="252" width="70" height="70" fill="#2E7D4F"/>
+    <rect x="562" y="252" width="70" height="70" fill="#7CD992"/>
+    <rect x="476" y="338" width="70" height="70" fill="#E8623C"/>
+    <rect x="562" y="338" width="70" height="70" fill="#111111"/>
+
+    <!-- Row 3 -->
+    <rect x="0" y="448" width="212" height="212" rx="8" fill="#F6F1E4"/>
+    <circle cx="106" cy="528" r="46" fill="#E8623C"/>
+    <rect x="40" y="592" width="132" height="32" rx="16" fill="#111111"/>
+    <text x="106" y="612" font-family="Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.4" text-anchor="middle" fill="#FFFFFF">GRAND OPENING</text>
+
+    <rect x="224" y="448" width="212" height="212" rx="8" fill="#2E7D4F"/>
+    <text x="330" y="544" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1" text-anchor="middle" fill="#F6F1E4">ICED</text>
+    <text x="330" y="582" font-family="Helvetica Neue, Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="-1" text-anchor="middle" fill="#7CD992">OAT.</text>
+
+    <rect x="448" y="448" width="212" height="212" rx="8" fill="#111111"/>
+    <rect x="480" y="480" width="148" height="148" fill="none" stroke="#F6F1E4" stroke-width="6"/>
+    <text x="554" y="550" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="2" text-anchor="middle" fill="#FFFFFF">DM FOR</text>
+    <text x="554" y="576" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="2" text-anchor="middle" fill="#7CD992">WHOLESALE</text>
+
+    <!-- Bottom handle bar -->
+    <text x="0" y="704" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="800" fill="#111111">@komamatcha.id</text>
+    <text x="660" y="704" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="end" fill="#666666">9-POST LAUNCH GRID</text>
+  </g>
+</svg>
