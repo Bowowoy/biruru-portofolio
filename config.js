@@ -24,7 +24,7 @@ window.DEFAULT_PORTFOLIO_CONFIG = {
     availability: "Available for Freelance & Collaborations",
     copyright: "© 2026 YOUR STUDIO. All works reserved.",
     ctaLabel: "Start a Project",
-    showCustomizer: true,   // Ubah ke false untuk menyembunyikan & menonaktifkan tombol Customize
+    showCustomizer: false,   // Ubah ke false untuk menyembunyikan & menonaktifkan tombol Customize
     socials: [
       { label: "Instagram", url: "https://instagram.com/" },
       { label: "Behance", url: "https://behance.net/" },
