@@ -13,22 +13,22 @@
 window.DEFAULT_PORTFOLIO_CONFIG = {
   // 1. IDENTITAS BRAND & TEKS UTAMA
   site: {
-    brandName: "YOUR STUDIO",
-    logoText: "YOUR STUDIO",
-    role: "Packaging • Streetwear • Social Media",
-    greeting: "Hello! Welcome to my portfolio",
+    brandName: "Biruru Graphics",
+    logoText: "Biruru Graphics",
+    role: "Packaging • Streetwear • Social Media • Video",
+    greeting: "Berkarya bersama Biruru!",
     tagline:
-      "Desainer grafis independen yang berfokus pada Packaging Design, Streetwear Apparel, dan Social Media Visual Systems yang berani dan berkarakter.",
-    email: "hello@yourstudio.design",
-    location: "Jakarta, Indonesia",
-    availability: "Available for Freelance & Collaborations",
-    copyright: "© 2026 YOUR STUDIO. All works reserved.",
+      "Pekerja kreatif independen yang berfokus pada Packaging Design, Streetwear Apparel, dan Social Media Content yang berdampak dan beribu seru.",
+    email: "lintangsquad26@gmail.com",
+    location: "Kebumen, Indonesia",
+    availability: "Available for Works & Collaborations",
+    copyright: "© 2026 Biruru Graphics. All works reserved.",
     ctaLabel: "Start a Project",
     showCustomizer: true,   // Ubah ke false untuk menyembunyikan & menonaktifkan tombol Customize
     socials: [
       { label: "Instagram", url: "https://instagram.com/" },
-      { label: "Behance", url: "https://behance.net/" },
-      { label: "Dribbble", url: "https://dribbble.com/" },
+      { label: "Tiktok", url: "https://behance.net/" },
+      { label: "Pinterest", url: "https://dribbble.com/" },
       { label: "LinkedIn", url: "https://linkedin.com/" }
     ]
   },
@@ -44,8 +44,8 @@ window.DEFAULT_PORTFOLIO_CONFIG = {
     borderColor: "#E6E6E2",
     overlayBg: "rgba(15, 15, 15, 0.86)",
     overlayText: "#FFFFFF",
-    fontHeading: "Space Grotesk",
-    fontBody: "Plus Jakarta Sans",
+    fontHeading: "Plus Jakarta Sans",
+    fontBody: "Space Grotesk",
     gridColumns: 3,         // 2, 3, atau 4
     gridGap: 18,            // px (0 - 40)
     cardRadius: 4,          // px (0 - 24)
@@ -92,7 +92,8 @@ window.DEFAULT_PORTFOLIO_CONFIG = {
     "All",
     "Packaging Design",
     "Streetwear Design",
-    "Social Media Design"
+    "Social Media Design",
+    "Video"
   ],
 
   // 5. DAFTAR PROYEK PORTFOLIO (9 Showcase Berkualitas Tinggi)
