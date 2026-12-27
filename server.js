@@ -19,15 +19,22 @@ const PUBLIC_FILES = new Map([
 
 app.use("/assets", express.static(path.join(__dirname, "assets"), { dotfiles: "ignore" }));
 
+function sendFreshFile(res, filename) {
+  res.set("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
+  res.set("Pragma", "no-cache");
+  res.set("Expires", "0");
+  return res.sendFile(path.join(__dirname, filename), { etag: false, lastModified: false });
+}
+
 for (const [route, filename] of PUBLIC_FILES) {
   app.get(route, (_req, res) => {
-    res.sendFile(path.join(__dirname, filename));
+    sendFreshFile(res, filename);
   });
 }
 
 app.use((req, res) => {
   if (req.method === "GET" && req.accepts("html")) {
-    return res.sendFile(path.join(__dirname, "index.html"));
+    return sendFreshFile(res, "index.html");
   }
   return res.status(404).send("Not found");
 });

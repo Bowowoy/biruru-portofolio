@@ -6,6 +6,7 @@
   "use strict";
 
   const STORAGE_KEY = "studio_portfolio_config_v1";
+  const CONFIG_HASH_KEY = "studio_portfolio_config_hash_v1";
 
   const THEME_PRESETS = {
     "gallery-white": {
@@ -58,9 +59,39 @@
     return JSON.parse(JSON.stringify(obj));
   }
 
+  function hashString(str) {
+    let hash = 0x811c9dc5;
+    for (let i = 0; i < str.length; i++) {
+      hash ^= str.charCodeAt(i);
+      hash = Math.imul(hash, 0x01000193);
+    }
+    return (hash >>> 0).toString(16);
+  }
+
+  function getBaseConfigHash() {
+    try {
+      return hashString(JSON.stringify(window.DEFAULT_PORTFOLIO_CONFIG || {}));
+    } catch {
+      return "0";
+    }
+  }
+
+  const baseConfigHash = getBaseConfigHash();
+
   function loadConfig() {
     const base = deepClone(window.DEFAULT_PORTFOLIO_CONFIG);
+    // Saat Customizer dinonaktifkan, selalu gunakan config.js sebagai sumber utama
+    if (base.site && base.site.showCustomizer === false) {
+      return base;
+    }
     try {
+      const savedHash = localStorage.getItem(CONFIG_HASH_KEY);
+      // Jika config.js berubah (atau data lama belum punya hash), reset cache lokal agar tersinkron otomatis
+      if (savedHash !== baseConfigHash) {
+        localStorage.removeItem(STORAGE_KEY);
+        localStorage.setItem(CONFIG_HASH_KEY, baseConfigHash);
+        return base;
+      }
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
@@ -92,6 +123,7 @@
   function saveConfig() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(config));
+      localStorage.setItem(CONFIG_HASH_KEY, baseConfigHash);
     } catch (err) {
       showToast("Storage penuh — gunakan URL gambar atau kurangi ukuran upload.");
     }
@@ -147,6 +179,10 @@
   function renderSite() {
     const s = config.site;
     document.title = `${s.brandName} — Packaging, Streetwear & Social Media Portfolio`;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && s.tagline) {
+      metaDesc.setAttribute("content", s.tagline);
+    }
     document.getElementById("brandNameText").textContent = s.brandName;
     document.getElementById("brandRoleText").textContent = s.role;
     document.getElementById("availabilityText").textContent = s.availability;
@@ -851,6 +887,7 @@
     document.getElementById("resetConfigBtn").addEventListener("click", () => {
       if (confirm("Reset seluruh teks, tema, dan proyek kembali ke desain default?")) {
         localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(CONFIG_HASH_KEY);
         config = deepClone(window.DEFAULT_PORTFOLIO_CONFIG);
         activeCategory = "All";
         closeProjectEditor();
