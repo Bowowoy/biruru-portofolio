@@ -51,7 +51,7 @@
         <p class="hero-tagline" id="heroTagline"></p>
       </div>
       <div class="hero-actions">
-        <a href="mailto:hello@yourstudio.design" class="hero-email-btn" id="heroEmailBtn">
+        <a href="mailto:lintangsquad26@gmail.com" class="hero-email-btn" id="heroEmailBtn">
           <span id="heroCtaLabel">Start a Project</span>
           <span aria-hidden="true">↗</span>
         </a>
@@ -92,7 +92,7 @@
           <div class="contact-meta-row">
             <span>Email</span>
             <div>
-              <strong id="contactEmailDisplay">lintangsquad25@gmail.com</strong>
+              <strong id="contactEmailDisplay">lintangsquad26@gmail.com</strong>
               <button class="copy-email-btn" id="copyEmailBtn" type="button">Copy</button>
             </div>
           </div>
@@ -428,7 +428,16 @@
   <!-- Toast feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="config.js?v=2"></script>
-  <script src="app.js?v=2"></script>
+  <script>
+    (function () {
+      var version = Date.now();
+      ["config.js", "app.js"].forEach(function (src) {
+        var script = document.createElement("script");
+        script.src = src + "?v=" + version;
+        script.async = false;
+        document.body.appendChild(script);
+      });
+    })();
+  </script>
 </body>
 </html>
