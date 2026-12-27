@@ -183,6 +183,12 @@ button {
   height: 15px;
 }
 
+.btn-customize[hidden],
+.studio-drawer[hidden],
+.studio-backdrop[hidden] {
+  display: none;
+}
+
 .mobile-menu-btn {
   display: none;
   padding: 8px;

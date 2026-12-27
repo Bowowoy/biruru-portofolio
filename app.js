@@ -67,7 +67,11 @@
         return {
           ...base,
           ...parsed,
-          site: { ...base.site, ...(parsed.site || {}) },
+          site: {
+            ...base.site,
+            ...(parsed.site || {}),
+            showCustomizer: base.site.showCustomizer
+          },
           theme: { ...base.theme, ...(parsed.theme || {}) },
           about: { ...base.about, ...(parsed.about || {}) },
           categories: Array.isArray(parsed.categories) ? parsed.categories : base.categories,
@@ -156,6 +160,22 @@
     document.getElementById("contactLocationDisplay").textContent = s.location;
     document.getElementById("contactStatusDisplay").textContent = s.availability;
 
+    const customizerEnabled = s.showCustomizer !== false;
+    const openStudioBtn = document.getElementById("openStudioBtn");
+    if (openStudioBtn) {
+      openStudioBtn.hidden = !customizerEnabled;
+      openStudioBtn.disabled = !customizerEnabled;
+      openStudioBtn.setAttribute("aria-hidden", String(!customizerEnabled));
+    }
+    if (studioDrawer && studioBackdrop) {
+      studioDrawer.hidden = !customizerEnabled;
+      studioBackdrop.hidden = !customizerEnabled;
+      if (!customizerEnabled) {
+        studioDrawer.classList.remove("open");
+        studioBackdrop.classList.remove("open");
+      }
+    }
+
     const socialsWrap = document.getElementById("heroSocials");
     socialsWrap.innerHTML = (s.socials || [])
       .filter((item) => item.label && item.url)
@@ -225,7 +245,11 @@
     const list = getFilteredProjects();
 
     if (list.length === 0) {
-      grid.innerHTML = `<div class="empty-state">Belum ada proyek di kategori ini. Buka panel <strong>Customize → Projects</strong> untuk menambah karya baru.</div>`;
+      const msg =
+        config.site.showCustomizer === false
+          ? "Belum ada proyek di kategori ini."
+          : "Belum ada proyek di kategori ini. Buka panel <strong>Customize → Projects</strong> untuk menambah karya baru.";
+      grid.innerHTML = `<div class="empty-state">${msg}</div>`;
       return;
     }
 
@@ -376,6 +400,7 @@
   const studioBackdrop = document.getElementById("studioBackdrop");
 
   function openStudio() {
+    if (config.site.showCustomizer === false) return;
     syncStudioInputs();
     renderProjectManager();
     studioDrawer.classList.add("open");
@@ -875,7 +900,9 @@
       showToast(`Terima kasih ${name}! Brief untuk ${service} siap dikirim.`);
       const subject = encodeURIComponent(`Project Inquiry: ${service} — ${name}`);
       const body = encodeURIComponent(`${msg}\n\n— ${name}`);
-      window.open(`mailto:${config.site.email}?subject=${subject}&body=${body}`, "_blank");
+      const mailtoLink = document.createElement("a");
+      mailtoLink.href = `mailto:${config.site.email}?subject=${subject}&body=${body}`;
+      mailtoLink.click();
       e.target.reset();
     });
 
