@@ -13,8 +13,8 @@
 window.DEFAULT_PORTFOLIO_CONFIG = {
   // 1. IDENTITAS BRAND & TEKS UTAMA
   site: {
-    brandName: "YOUR STUDIO",
-    logoText: "YOUR STUDIO",
+    brandName: "Biruru Graphics",
+    logoText: "Biruru Graphics",
     role: "Packaging • Streetwear • Social Media",
     greeting: "Hello! Welcome to my portfolio",
     tagline:
